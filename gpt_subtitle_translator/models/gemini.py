@@ -90,8 +90,10 @@ model_params = {
         "thinking_enabled": True,
         "supports_temperature": False,
         "thinking_level": ThinkingLevel.LOW,
-    },
+    }
 }
+
+model_params["gemini-helium"] = model_params["gemini-4-hydrogen"]
 
 _STREAM_END = object()
 
